@@ -3,7 +3,7 @@ import streamlit as st
 from google import genai
 from google.genai import types
 
-MODEL = "gemini-3.8-flash"
+MODEL = "gemini-3.5-flash-lite"
 RULES = """You are Viva Coach. First call list_files, then read_file on the
 important files. Ask ONE viva question at a time about this student's code.
 After each answer, score it out of 10 and explain gaps simply. If the answer is
